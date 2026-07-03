@@ -18,7 +18,7 @@ public class EmployeeController {
 	private EmployeeService service;
 
 	// Home Page
-	@GetMapping("/")
+	@GetMapping("/home")
 	public String home() {
 		return "home";
 	}
